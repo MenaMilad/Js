@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Modal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>Interactive Modal</h1>
+        <p>Project 4</p>
+        <a href="index.html" class="back-link">Back to Dashboard</a>
+    </header>
+
+    <main class="container-single">
+        <section class="card-single">
+            <h2>Modal Interaction</h2>
+            <button id="openModal" class="btn">Open Modal</button>
+
+            <div id="modal" class="modal-overlay">
+                <div class="modal-content">
+                    <span id="closeModal" class="close-btn">&times;</span>
+                    <h3>Modal Title</h3>
+                    <p>This is the content of the popup modal. You can add text, forms, or images here.</p>
+                    <div class="modal-actions">
+                        <button id="confirmBtn" class="btn btn-primary">Confirm</button>
+                        <button id="cancelBtn" class="btn btn-secondary">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
